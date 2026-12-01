@@ -7,16 +7,16 @@
   // 모든 오디오 링크 목록 — 녹음 완료 후 링크 추가 시 자동 연동
   // ================================================================
   const audioMap = {
-      '책을 많이 읽을 겁니다.': '',
-      '공항에서 비행기를 탈 겁니다.': '',
-      '노래를 들을 거예요.': '',
-      '저녁에는 날씨가 추울 거예요.': '',
-      '친구를 도와줄 거예요.': '',
-      '학교에서 프랑스어를 가르칠 거예요.': '',
-      '우산을 안 쓸 거예요.': '',
-      '내일 집으로 돌아갈 거예요.': '',
-      '언니랑 테니스를 칠 거예요.': '',
-      '공원에서 그림을 그릴 거예요.': '',
+      'C3S1': 'https://res.cloudinary.com/de76i94ia/video/upload/v1795688649/C3S1-F_t6njv4.mp3',
+      'C3S2': 'https://res.cloudinary.com/de76i94ia/video/upload/v1795689115/C3S2-F_dcshs3.mp3',
+      'C3S3': 'https://res.cloudinary.com/de76i94ia/video/upload/v1795689136/C3S3-F_ossp5a.mp3',
+      'C3S4': 'https://res.cloudinary.com/de76i94ia/video/upload/v1795689164/C3S4-F_hnj9og.mp3',
+      'C3S5': 'https://res.cloudinary.com/de76i94ia/video/upload/v1795689191/C3S5-M_raywt0.mp3',
+      'C3S6': 'https://res.cloudinary.com/de76i94ia/video/upload/v1795689216/C3S6-M_gmqjqe.mp3',
+      'C3S7': 'https://res.cloudinary.com/de76i94ia/video/upload/v1795689237/C3S7-M_g8x7ko.mp3',
+      'C3S8': 'https://res.cloudinary.com/de76i94ia/video/upload/v1795689268/C3S8-M_dooygd.mp3',
+      'C3S9': 'https://res.cloudinary.com/de76i94ia/video/upload/v1795689289/C3S9-F_dk42ly.mp3',
+      'C3S10': 'https://res.cloudinary.com/de76i94ia/video/upload/v1795689311/C3S10-M_caxyx1.mp3',
   };
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
@@ -398,16 +398,16 @@ const pageState = {};
 const visitedPages = new Set();
 
 const SENTENCES = [
-  { ko: '책을 많이 읽을 겁니다.', fr: 'Je lirai beaucoup de livres.', audio: audioMap['책을 많이 읽을 겁니다.'] },
-  { ko: '공항에서 비행기를 탈 겁니다.', fr: 'Je prendrai l’avion à l’aéroport.', audio: audioMap['공항에서 비행기를 탈 겁니다.'] },
-  { ko: '노래를 들을 거예요.', fr: 'J’écouterai une chanson.', audio: audioMap['노래를 들을 거예요.'] },
-  { ko: '저녁에는 날씨가 추울 거예요.', fr: 'Le soir, il fera froid.', audio: audioMap['저녁에는 날씨가 추울 거예요.'] },
-  { ko: '친구를 도와줄 거예요.', fr: 'J’aiderai un ami.', audio: audioMap['친구를 도와줄 거예요.'] },
-  { ko: '학교에서 프랑스어를 가르칠 거예요.', fr: 'J’enseignerai le français à l’école.', audio: audioMap['학교에서 프랑스어를 가르칠 거예요.'] },
-  { ko: '우산을 안 쓸 거예요.', fr: 'Je n’utiliserai pas de parapluie.', audio: audioMap['우산을 안 쓸 거예요.'] },
-  { ko: '내일 집으로 돌아갈 거예요.', fr: 'Demain, je vais rentrer à la maison.', audio: audioMap['내일 집으로 돌아갈 거예요.'] },
-  { ko: '언니랑 테니스를 칠 거예요.', fr: 'Je jouerai au tennis avec ma grande sœur.', audio: audioMap['언니랑 테니스를 칠 거예요.'] },
-  { ko: '공원에서 그림을 그릴 거예요.', fr: 'Je dessinerai au parc.', audio: audioMap['공원에서 그림을 그릴 거예요.'] },
+  { ko: '책을 많이 읽을 겁니다.', fr: 'Je lirai beaucoup de livres.', audio: audioMap['C3S1'] },
+  { ko: '공항에서 비행기를 탈 겁니다.', fr: 'Je prendrai l’avion à l’aéroport.', audio: audioMap['C3S2'] },
+  { ko: '노래를 들을 거예요.', fr: 'J’écouterai une chanson.', audio: audioMap['C3S3'] },
+  { ko: '저녁에는 날씨가 추울 거예요.', fr: 'Le soir, il fera froid.', audio: audioMap['C3S4'] },
+  { ko: '친구를 도와줄 거예요.', fr: 'J’aiderai un ami.', audio: audioMap['C3S5'] },
+  { ko: '학교에서 프랑스어를 가르칠 거예요.', fr: 'J’enseignerai le français à l’école.', audio: audioMap['C3S6'] },
+  { ko: '우산을 안 쓸 거예요.', fr: 'Je n’utiliserai pas de parapluie.', audio: audioMap['C3S7'] },
+  { ko: '내일 집으로 돌아갈 거예요.', fr: 'Demain, je vais rentrer à la maison.', audio: audioMap['C3S8'] },
+  { ko: '언니랑 테니스를 칠 거예요.', fr: 'Je jouerai au tennis avec ma grande sœur.', audio: audioMap['C3S9'] },
+  { ko: '공원에서 그림을 그릴 거예요.', fr: 'Je dessinerai au parc.', audio: audioMap['C3S10'] },
 ];
 
 const EXERCISES = {
