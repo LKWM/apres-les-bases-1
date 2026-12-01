@@ -7,16 +7,16 @@
   // 모든 오디오 링크 목록 — 녹음 완료 후 링크 추가 시 자동 연동
   // ================================================================
   const audioMap = {
-      '주말에는 친구를 만나요. 그리고 백화점에 가요.': '',
-      '주말에는 친구를 만나고 백화점에 가요.': '',
-      '운동화가 가볍고 편해요.': '',
-      '여행을 좋아하고 게임도 자주 해요.': '',
-      '컴퓨터가 비싸고 무거워요.': '',
-      '집에 책상만 있고 의자는 없어요.': '',
-      '가수는 노래도 부르고 춤도 춰요.': '',
-      '저는 바다를 좋아하고 산을 싫어해요.': '',
-      '잘 쉬고 내일 학교에서 봐요.': '',
-      '어디에 가고 무엇을 해요?': '',
+      'C1S1': '',
+      'C1S2': '',
+      'C1S3': '',
+      'C1S4': '',
+      'C1S5': '',
+      'C1S6': '',
+      'C1S7': '',
+      'C1S8': '',
+      'C1S9': '',
+      'C1S10': '',
   };
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
@@ -398,16 +398,16 @@ const pageState = {};
 const visitedPages = new Set();
 
 const SENTENCES = [
-  { ko: '주말에는 친구를 만나요. 그리고 백화점에 가요.', fr: 'Le week-end, je rencontre un ami. Et je vais au grand magasin.', audio: audioMap['주말에는 친구를 만나요. 그리고 백화점에 가요.'] },
-  { ko: '주말에는 친구를 만나고 백화점에 가요.', fr: 'Le week-end, je rencontre un ami et je vais au grand magasin.', audio: audioMap['주말에는 친구를 만나고 백화점에 가요.'] },
-  { ko: '운동화가 가볍고 편해요.', fr: 'Les baskets sont légères et confortables.', audio: audioMap['운동화가 가볍고 편해요.'] },
-  { ko: '여행을 좋아하고 게임도 자주 해요.', fr: 'J’aime voyager et je joue aussi souvent aux jeux vidéo.', audio: audioMap['여행을 좋아하고 게임도 자주 해요.'] },
-  { ko: '컴퓨터가 비싸고 무거워요.', fr: 'L’ordinateur est cher et lourd.', audio: audioMap['컴퓨터가 비싸고 무거워요.'] },
-  { ko: '집에 책상만 있고 의자는 없어요.', fr: 'Il y a seulement un bureau à la maison et il n’y a pas de chaise.', audio: audioMap['집에 책상만 있고 의자는 없어요.'] },
-  { ko: '가수는 노래도 부르고 춤도 춰요.', fr: 'Un chanteur chante des chansons et danse aussi.', audio: audioMap['가수는 노래도 부르고 춤도 춰요.'] },
-  { ko: '저는 바다를 좋아하고 산을 싫어해요.', fr: 'J’aime la mer et je déteste la montagne.', audio: audioMap['저는 바다를 좋아하고 산을 싫어해요.'] },
-  { ko: '잘 쉬고 내일 학교에서 봐요.', fr: 'Reposez-vous bien et on se voit demain à l’école.', audio: audioMap['잘 쉬고 내일 학교에서 봐요.'] },
-  { ko: '어디에 가고 무엇을 해요?', fr: 'Où allez-vous et que faites-vous ?', audio: audioMap['어디에 가고 무엇을 해요?'] },
+  { ko: '주말에는 친구를 만나요. 그리고 백화점에 가요.', fr: 'Le week-end, je rencontre un ami. Et je vais au grand magasin.', audio: audioMap['C1S1'] },
+  { ko: '주말에는 친구를 만나고 백화점에 가요.', fr: 'Le week-end, je rencontre un ami et je vais au grand magasin.', audio: audioMap['C1S2'] },
+  { ko: '운동화가 가볍고 편해요.', fr: 'Les baskets sont légères et confortables.', audio: audioMap['C1S3'] },
+  { ko: '여행을 좋아하고 게임도 자주 해요.', fr: 'J’aime voyager et je joue aussi souvent aux jeux vidéo.', audio: audioMap['C1S4'] },
+  { ko: '컴퓨터가 비싸고 무거워요.', fr: 'L’ordinateur est cher et lourd.', audio: audioMap['C1S5'] },
+  { ko: '집에 책상만 있고 의자는 없어요.', fr: 'Il y a seulement un bureau à la maison et il n’y a pas de chaise.', audio: audioMap['C1S6'] },
+  { ko: '가수는 노래도 부르고 춤도 춰요.', fr: 'Un chanteur chante des chansons et danse aussi.', audio: audioMap['C1S7'] },
+  { ko: '저는 바다를 좋아하고 산을 싫어해요.', fr: 'J’aime la mer et je déteste la montagne.', audio: audioMap['C1S8'] },
+  { ko: '잘 쉬고 내일 학교에서 봐요.', fr: 'Reposez-vous bien et on se voit demain à l’école.', audio: audioMap['C1S9'] },
+  { ko: '어디에 가고 무엇을 해요?', fr: 'Où allez-vous et que faites-vous ?', audio: audioMap['C1S10'] },
 ];
 
 const EXERCISES = {
