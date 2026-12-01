@@ -7,16 +7,16 @@
   // 모든 오디오 링크 목록 — 녹음 완료 후 링크 추가 시 자동 연동
   // ================================================================
   const audioMap = {
-      '이 기차는 부산으로 가요.': '',
-      '그 비행기는 서울로 가요.': '',
-      '저 버스는 광주에 가요.': '',
-      '이건 제 전화번호예요.': '',
-      '그건 좀 비싸요.': '',
-      '저건 얼마예요?': '',
-      '이건 만 원이고 저건 이만 원이에요.': '',
-      '이 신발 어때요?': '',
-      '그 사람이 누구예요?': '',
-      '저 사람을 알아요?': '',
+      'C2S1': 'https://res.cloudinary.com/de76i94ia/video/upload/v1795451903/C2S1-F_bnjfns.mp3',
+      'C2S2': 'https://res.cloudinary.com/de76i94ia/video/upload/v1795451954/C2S2-F_zqwfk0.mp3',
+      'C2S3': 'https://res.cloudinary.com/de76i94ia/video/upload/v1795451975/C2S3-F_givydt.mp3',
+      'C2S4': '',
+      'C2S5': '',
+      'C2S6': '',
+      'C2S7': '',
+      'C2S8': '',
+      'C2S9': '',
+      'C2S10': '',
   };
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
@@ -411,16 +411,16 @@ const pageState = {};
 const visitedPages = new Set();
 
 const SENTENCES = [
-  { ko: '이 기차는 부산으로 가요.', fr: 'Ce train va à Busan.', audio: audioMap['이 기차는 부산으로 가요.'] },
-  { ko: '그 비행기는 서울로 가요.', fr: 'Cet avion va à Séoul.', audio: audioMap['그 비행기는 서울로 가요.'] },
-  { ko: '저 버스는 광주에 가요.', fr: 'Ce bus là-bas va à Gwangju.', audio: audioMap['저 버스는 광주에 가요.'] },
-  { ko: '이건 제 전화번호예요.', fr: 'C’est mon numéro de téléphone.', audio: audioMap['이건 제 전화번호예요.'] },
-  { ko: '그건 좀 비싸요.', fr: 'C’est un peu cher.', audio: audioMap['그건 좀 비싸요.'] },
-  { ko: '저건 얼마예요?', fr: 'Combien coûte celui-là, là-bas ?', audio: audioMap['저건 얼마예요?'] },
-  { ko: '이건 만 원이고 저건 이만 원이에요.', fr: 'Celui-ci coûte 10 000 wons et celui-là, là-bas, 20 000 wons.', audio: audioMap['이건 만 원이고 저건 이만 원이에요.'] },
-  { ko: '이 신발 어때요?', fr: 'Comment trouvez-vous ces chaussures ?', audio: audioMap['이 신발 어때요?'] },
-  { ko: '그 사람이 누구예요?', fr: 'Qui est cette personne ?', audio: audioMap['그 사람이 누구예요?'] },
-  { ko: '저 사람을 알아요?', fr: 'Connaissez-vous cette personne là-bas ?', audio: audioMap['저 사람을 알아요?'] },
+  { ko: '이 기차는 부산으로 가요.', fr: 'Ce train va à Busan.', audio: audioMap['C2S1'] },
+  { ko: '그 비행기는 서울로 가요.', fr: 'Cet avion va à Séoul.', audio: audioMap['C2S2'] },
+  { ko: '저 버스는 광주에 가요.', fr: 'Ce bus là-bas va à Gwangju.', audio: audioMap['C2S3'] },
+  { ko: '이건 제 전화번호예요.', fr: 'C’est mon numéro de téléphone.', audio: audioMap['C2S4'] },
+  { ko: '그건 좀 비싸요.', fr: 'C’est un peu cher.', audio: audioMap['C2S5'] },
+  { ko: '저건 얼마예요?', fr: 'Combien coûte celui-là, là-bas ?', audio: audioMap['C2S6'] },
+  { ko: '이건 만 원이고 저건 이만 원이에요.', fr: 'Celui-ci coûte 10 000 wons et celui-là, là-bas, 20 000 wons.', audio: audioMap['C2S7'] },
+  { ko: '이 신발 어때요?', fr: 'Comment trouvez-vous ces chaussures ?', audio: audioMap['C2S8'] },
+  { ko: '그 사람이 누구예요?', fr: 'Qui est cette personne ?', audio: audioMap['C2S9'] },
+  { ko: '저 사람을 알아요?', fr: 'Connaissez-vous cette personne là-bas ?', audio: audioMap['C2S10'] },
 ];
 
 const EXERCISES = {
