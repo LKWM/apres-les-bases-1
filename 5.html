@@ -721,6 +721,16 @@ async function startLesson() {
   goToPage(2);
 }
 
+// 페이지 이미지는 레슨 로드 시 미리 불러와 페이지 입장 순간 크기가 확정되도록 한다
+function preloadPageImages() {
+  Object.keys(IMAGES).forEach(k => {
+    const n = Number(k);
+    applyPageImage(n);
+    const img = document.getElementById('img-' + n);
+    if (img) img.addEventListener('load', () => { if (currentPage === n && FIT_PAGES.indexOf(n) !== -1) fitPageContent(n); });
+  });
+}
+
 function applyPageImage(n) {
   const wrap = document.getElementById('img-wrap-' + n);
   if (!wrap) return;
@@ -820,6 +830,8 @@ function fitPageContent(n) {
 function handlePageEnter(n) {
   applyPageImage(n);
   if (FIT_PAGES.indexOf(n) !== -1) {
+    // 입장 즉시(첫 화면 그리기 전) 동기 계산 — 이전 페이지 크기로 먼저 보였다가 다시 줄어드는 현상 방지
+    fitPageContent(n);
     // 웹폰트 로딩으로 높이가 바뀌므로 여러 시점에 다시 맞춘다
     setTimeout(() => fitPageContent(n), 60);
     setTimeout(() => fitPageContent(n), 320);
@@ -1274,4 +1286,5 @@ style.textContent = '@keyframes spin { from{transform:rotate(0)} to{transform:ro
 document.head.appendChild(style);
 
 initBlankClicks();
+preloadPageImages();
 </script>
