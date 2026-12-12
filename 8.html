@@ -508,7 +508,7 @@ function toggleKeyboard() {
   document.getElementById('kb-btn').classList.toggle('on', open);
   const ta = wText();
   if (open) { ta.setAttribute('inputmode', 'none'); ta.blur(); }
-  else ta.removeAttribute('inputmode');
+  else { ta.removeAttribute('inputmode'); setShift(false); }
   resetComposition();
   fitWriting();
   requestAnimationFrame(() => updateCaret(true));
@@ -516,6 +516,7 @@ function toggleKeyboard() {
 function lockWriting() {
   const ta = wText();
   ta.readOnly = true;
+  setShift(false);
   document.getElementById('in-col').classList.add('kb-locked');
   ['kb-btn', 'save-btn', 'submit-btn'].forEach(id => document.getElementById(id).disabled = true);
   document.querySelectorAll('#kb .kb-key').forEach(k => k.disabled = true);
@@ -690,7 +691,14 @@ function backspace() {
   if (pos !== end) { ta.value = ta.value.slice(0, pos) + ta.value.slice(end); ta.setSelectionRange(pos, pos); return; }
   if (pos > 0) { ta.value = ta.value.slice(0, pos - 1) + ta.value.slice(pos); ta.setSelectionRange(pos - 1, pos - 1); }
 }
-function setShift(on) { shiftOn = on; document.getElementById('kb-shift').classList.toggle('on', on); }
+function setShift(on) {
+  shiftOn = on;
+  document.getElementById('kb-shift').classList.toggle('on', on);
+  document.querySelectorAll('#kb .kb-key').forEach(b => {
+    const k = b.dataset.k;
+    if (SHIFT_MAP[k]) b.textContent = on ? SHIFT_MAP[k] : k;
+  });
+}
 function pressKey(k) {
   if (submitted) return;
   if (k === '⇧') { setShift(!shiftOn); return; }
