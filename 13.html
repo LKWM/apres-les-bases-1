@@ -36,7 +36,7 @@
   };
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-  <title>Après les bases (1) — Chapitre 1 — Leçon interactive</title>
+  <title>Après les bases (1) — Chapitre 4 — Leçon interactive</title>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://unpkg.com/@phosphor-icons/web"></script>
@@ -89,20 +89,10 @@
 .expl-card { background:#f5f3ff; border:0.15vh solid #e9d5ff; border-radius:1.2vw; padding:2vh 3vw; display:flex; flex-direction:column; align-items:center; gap:0.8vh; box-shadow:0 0.4vh 1.5vh rgba(124,58,237,0.08); }
 .expl-icon { font-size:clamp(1.5rem,max(3vw,3vh),2rem); color:#7c3aed; }
 .expl-ko { font-size:clamp(1.3rem,max(3.5vw,3.5vh),2.3rem); font-weight:700; text-align:center; }
-.expl-ko-sm { font-size:clamp(1.2rem,max(3vw,3vh),1.9rem); font-weight:700; }
+.expl-ko-sm { font-size:clamp(1.2rem,max(3vw,3vh),1.9rem); font-weight:700; text-align:center; }
 .expl-sub { font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh); font-weight:500; text-align:center; }
 .expl-sub2 { font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh); font-weight:500; text-align:center; color:#6b7280; font-style:italic; }
 .expl-text { font-size:min(clamp(0.99rem,max(2.53vw,2.53vh),1.43rem),3vh); font-weight:500; line-height:1.7; text-align:center; color:#1e1b2e; }
-/* Page 10: 넘칠 때 카드 폭은 그대로 두고 글씨 크기만 상대 배율로 줄인다 */
-#page-10 .expl-ko { font-size: calc(clamp(1.3rem,max(3.5vw,3.5vh),2.3rem) * var(--fit10, 1)) !important; }
-#page-10 .expl-ko-sm { font-size: calc(clamp(1.2rem,max(3vw,3vh),1.9rem) * var(--fit10, 1)) !important; }
-#page-10 .expl-sub { font-size: calc(min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh) * var(--fit10, 1)) !important; }
-#page-10 .expl-sub2 { font-size: calc(min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh) * var(--fit10, 1)) !important; }
-#page-10 .expl-text { font-size: calc(min(clamp(0.99rem,max(2.53vw,2.53vh),1.43rem),3vh) * var(--fit10, 1)) !important; }
-#page-10 > div { gap: calc(1.5vh * var(--fit10, 1)) !important; }
-#page-10 .expl-cards { gap: calc(1.5vh * var(--fit10, 1)) !important; }
-#page-10 .expl-card { padding: calc(2vh * var(--fit10, 1)) calc(3vw * var(--fit10, 1)) !important; gap: calc(0.8vh * var(--fit10, 1)) !important; }
-#page-10 .expl-wrap > div + div { padding: calc(2vh * var(--fit10, 1)) calc(3vw * var(--fit10, 1)) !important; }
 @media (orientation: landscape) {
   .expl-cards { flex-direction:row; flex-wrap:wrap; justify-content:center; align-items:stretch; }
   .expl-cards.stack { flex-direction:column; }
@@ -124,15 +114,13 @@
 
   <!-- ════════ PAGE 1 ════════ -->
   <div class="page active flex-col bg-violet-50" id="page-1">
-        <div class="flex flex-col items-center" style="gap:3vh;">
+    <div class="flex flex-col items-center" style="gap:3vh;">
       <div style="width:clamp(3.5rem,max(12vw,12vh),99rem);height:clamp(3.5rem,max(12vw,12vh),99rem);border-radius:50%;background:linear-gradient(135deg,#7c3aed,#a78bfa);display:flex;align-items:center;justify-content:center;box-shadow:0 0.5vh 2vh rgba(124,58,237,0.25);flex-shrink:0;"><i class="ph ph-hand-tap" style="font-size:clamp(1.75rem,max(6vw,6vh),99rem);color:#fff;"></i></div>
       <p style="font-size:clamp(1.05rem,max(2.6vw,2.6vh),99rem);font-weight:800;letter-spacing:0.18em;text-transform:uppercase;color:#a78bfa;text-align:center;line-height:1.5;"><span style="white-space:nowrap;">Chapitre 4 :</span> <span style="display:inline-block;">La négation</span></p>
       <p style="font-size:clamp(1.28rem,max(2.88vw,2.88vh),99rem);font-weight:800;letter-spacing:0.18em;color:#a78bfa;text-align:center;margin-top:-1.5vh;">Leçon interactive 📱</p>
       <h1 style="font-size:clamp(1.5rem,max(5vw,5vh),99rem);font-weight:900;color:#4c1d95;text-align:center;line-height:1.15;margin-top:-1.5vh;">Je n'écoute pas de musique.</h1>
       <button onclick="startLesson()" style="margin-top:1vh;background:linear-gradient(135deg,#7c3aed,#4c1d95);color:#fff;border:none;border-radius:1.2vw;padding:1.8vh 8vw;font-family:'Nunito',sans-serif;font-size:clamp(0.9rem,max(2.5vw,2.5vh),99rem);font-weight:800;letter-spacing:0.06em;cursor:pointer;box-shadow:0 0.5vh 1.8vh rgba(124,58,237,0.2);transition:transform 0.15s;">Commencer</button>
     </div>
-
-  </div>
   </div>
 
   <!-- ════════ PAGE 2 ════════ -->
@@ -151,9 +139,9 @@
       <div style="background:#f5f3ff;border:0.15vh solid #e9d5ff;border-radius:1.2vw;padding:2vh 3vw;display:flex;flex-direction:column;align-items:center;gap:0.8vh;box-shadow:0 0.4vh 1.5vh rgba(124,58,237,0.08);width:100%;gap:1vh;">
         <p class="ko" style="font-size:clamp(1.3rem,max(3.5vw,3.5vh),2.3rem);font-weight:700;text-align:center;"><span class="text-blue-600">저</span>는 <span class="text-green-600">음악</span>을 <span class="text-red-500">안</span> <span class="text-purple-600">들어요</span>.</p>
         <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;"><span class="text-blue-600">je</span> <span class="text-green-600">musique</span> <span class="text-red-500">ne pas</span> <span class="text-purple-600">écouter</span></p>
-<p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Je n'écoute pas de musique.</p>
-      <button class="mic-btn disabled" id="mic-3" onclick="handleMicClick(3)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
-      <div class="feedback-area invisible-fb" id="feedback-3" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
+        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Je n'écoute pas de musique.</p>
+        <button class="mic-btn disabled" id="mic-3" onclick="handleMicClick(3)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
+        <div class="feedback-area invisible-fb" id="feedback-3" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
       </div>
     </div>
   </div>
@@ -168,16 +156,13 @@
         </div>
         <div class="expl-card card-clickable" onclick="playClickAudio(4, 0)">
           <div style="display:flex;align-items:center;gap:0.5vw;"><i class="ph-fill ph-speaker-high expl-icon"></i>
-          <p class="ko expl-ko">
-<span class="text-blue-600">저</span>는 <span class="text-green-600">음악</span>을 <span class="text-red-500">안</span> <span class="text-purple-600">들어요</span>.</p></div>
-          <p class="expl-sub">
-<span class="text-blue-600">je</span> <span class="text-green-600">musique</span> <span class="text-red-500">ne pas</span> <span class="text-purple-600">écouter</span>
-</p>
+          <p class="ko expl-ko"><span class="text-blue-600">저</span>는 <span class="text-green-600">음악</span>을 <span class="text-red-500">안</span> <span class="text-purple-600">들어요</span>.</p></div>
+          <p class="expl-sub"><span class="text-blue-600">je</span> <span class="text-green-600">musique</span> <span class="text-red-500">ne pas</span> <span class="text-purple-600">écouter</span></p>
           <p class="expl-sub2">Je n'écoute pas de musique.</p>
         </div>
         <div style="background:#f5f3ff;border:0.15vh solid #e9d5ff;border-radius:1.2vw;padding:2vh 3vw;display:flex;flex-direction:column;align-items:center;gap:0.8vh;box-shadow:0 0.4vh 1.5vh rgba(124,58,237,0.08);background:rgba(255,255,255,0.7);">
-        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#1e1b2e;">« 안 » est un adverbe de négation qui se place juste devant un verbe ou un adjectif. Il correspond à « ne…pas » en français. <span class="text-violet-600 font-bold">On emploie « 안 » quand il n’y a pas de raison particulière de nier, ou quand on ne le fait pas de son plein gré.</span> C’est pourquoi on peut comprendre l’exemple dans le sens où « je peux écouter de la musique, mais je n’en écoute pas parce que je n’en ai pas envie ».</p>
-      </div>
+          <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#1e1b2e;">« 안 » est un adverbe de négation qui se place juste devant un verbe ou un adjectif. Il correspond à « ne…pas » en français. <span class="text-violet-600 font-bold">On emploie « 안 » quand il n’y a pas de raison particulière de nier, ou quand on ne le fait pas de son plein gré.</span> C’est pourquoi on peut comprendre l’exemple dans le sens où « je peux écouter de la musique, mais je n’en écoute pas parce que je n’en ai pas envie ».</p>
+        </div>
       </div>
     </div>
   </div>
@@ -189,9 +174,9 @@
       <div style="background:#f5f3ff;border:0.15vh solid #e9d5ff;border-radius:1.2vw;padding:2vh 3vw;display:flex;flex-direction:column;align-items:center;gap:0.8vh;box-shadow:0 0.4vh 1.5vh rgba(124,58,237,0.08);width:100%;gap:1vh;">
         <p class="ko" style="font-size:clamp(1.3rem,max(3.5vw,3.5vh),2.3rem);font-weight:700;text-align:center;"><span class="text-blue-600">저</span>는 <span class="text-green-600">소리</span>를 <span class="text-red-500">못</span> <span class="text-purple-600">들어요</span>.</p>
         <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;"><span class="text-blue-600">je</span> <span class="text-green-600">son</span> <span class="text-red-500">ne pas pouvoir</span> <span class="text-purple-600">écouter</span></p>
-<p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Je ne peux pas entendre le son.</p>
-      <button class="mic-btn disabled" id="mic-5" onclick="handleMicClick(5)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
-      <div class="feedback-area invisible-fb" id="feedback-5" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
+        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Je ne peux pas entendre le son.</p>
+        <button class="mic-btn disabled" id="mic-5" onclick="handleMicClick(5)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
+        <div class="feedback-area invisible-fb" id="feedback-5" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
       </div>
     </div>
   </div>
@@ -206,16 +191,13 @@
         </div>
         <div class="expl-card card-clickable" onclick="playClickAudio(6, 0)">
           <div style="display:flex;align-items:center;gap:0.5vw;"><i class="ph-fill ph-speaker-high expl-icon"></i>
-          <p class="ko expl-ko">
-<span class="text-blue-600">저</span>는 <span class="text-green-600">소리</span>를 <span class="text-red-500">못</span> <span class="text-purple-600">들어요</span>.</p></div>
-          <p class="expl-sub">
-<span class="text-blue-600">je</span> <span class="text-green-600">son</span> <span class="text-red-500">ne pas pouvoir</span> <span class="text-purple-600">écouter</span>
-</p>
+          <p class="ko expl-ko"><span class="text-blue-600">저</span>는 <span class="text-green-600">소리</span>를 <span class="text-red-500">못</span> <span class="text-purple-600">들어요</span>.</p></div>
+          <p class="expl-sub"><span class="text-blue-600">je</span> <span class="text-green-600">son</span> <span class="text-red-500">ne pas pouvoir</span> <span class="text-purple-600">écouter</span></p>
           <p class="expl-sub2">Je ne peux pas entendre le son.</p>
         </div>
         <div style="background:#f5f3ff;border:0.15vh solid #e9d5ff;border-radius:1.2vw;padding:2vh 3vw;display:flex;flex-direction:column;align-items:center;gap:0.8vh;box-shadow:0 0.4vh 1.5vh rgba(124,58,237,0.08);background:rgba(255,255,255,0.7);">
-        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#1e1b2e;">« 못 » est aussi un adverbe de négation. Ça veut dire que, par manque de capacité ou à cause d’un facteur extérieur, <span class="text-violet-600 font-bold">il est impossible d’accomplir une action précise</span>, peu importe la volonté du sujet. Comme on nie la possibilité d’une action, on peut l’utiliser uniquement devant un verbe. Donc la phrase d’exemple veut dire que je suis sourd, non pas que je n’ai pas envie d’écouter.</p>
-      </div>
+          <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#1e1b2e;">« 못 » est aussi un adverbe de négation. Ça veut dire que, par manque de capacité ou à cause d’un facteur extérieur, <span class="text-violet-600 font-bold">il est impossible d’accomplir une action précise</span>, peu importe la volonté du sujet. Comme on nie la possibilité d’une action, on peut l’utiliser uniquement devant un verbe. Donc la phrase d’exemple veut dire que je suis sourd, non pas que je n’ai pas envie d’écouter.</p>
+        </div>
       </div>
     </div>
   </div>
@@ -227,9 +209,9 @@
       <div style="background:#f5f3ff;border:0.15vh solid #e9d5ff;border-radius:1.2vw;padding:2vh 3vw;display:flex;flex-direction:column;align-items:center;gap:0.8vh;box-shadow:0 0.4vh 1.5vh rgba(124,58,237,0.08);width:100%;gap:1vh;">
         <p class="ko" style="font-size:clamp(1.3rem,max(3.5vw,3.5vh),2.3rem);font-weight:700;text-align:center;"><span class="text-blue-600">저</span>는 <span class="text-green-600">음악</span>을 <span class="text-red-500">안</span> <span class="text-purple-600">들어요</span>.</p>
         <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;"><span class="text-blue-600">je</span> <span class="text-green-600">musique</span> <span class="text-red-500">ne pas</span> <span class="text-purple-600">écouter</span></p>
-<p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Je n'écoute pas de musique.</p>
-      <button class="mic-btn disabled" id="mic-7" onclick="handleMicClick(7)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
-      <div class="feedback-area invisible-fb" id="feedback-7" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
+        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Je n'écoute pas de musique.</p>
+        <button class="mic-btn disabled" id="mic-7" onclick="handleMicClick(7)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
+        <div class="feedback-area invisible-fb" id="feedback-7" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
       </div>
     </div>
   </div>
@@ -241,9 +223,9 @@
       <div style="background:#f5f3ff;border:0.15vh solid #e9d5ff;border-radius:1.2vw;padding:2vh 3vw;display:flex;flex-direction:column;align-items:center;gap:0.8vh;box-shadow:0 0.4vh 1.5vh rgba(124,58,237,0.08);width:100%;gap:1vh;">
         <p class="ko" style="font-size:clamp(1.3rem,max(3.5vw,3.5vh),2.3rem);font-weight:700;text-align:center;"><span class="text-blue-600">저</span>는 <span class="text-green-600">소리</span>를 <span class="text-red-500">못</span> <span class="text-purple-600">들어요</span>.</p>
         <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;"><span class="text-blue-600">je</span> <span class="text-green-600">son</span> <span class="text-red-500">ne pas pouvoir</span> <span class="text-purple-600">écouter</span></p>
-<p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Je ne peux pas entendre le son.</p>
-      <button class="mic-btn disabled" id="mic-8" onclick="handleMicClick(8)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
-      <div class="feedback-area invisible-fb" id="feedback-8" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
+        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Je ne peux pas entendre le son.</p>
+        <button class="mic-btn disabled" id="mic-8" onclick="handleMicClick(8)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
+        <div class="feedback-area invisible-fb" id="feedback-8" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
       </div>
     </div>
   </div>
@@ -263,8 +245,8 @@
           <p class="expl-sub2">ne pas bien faire </p>
         </div>
         <div style="background:#f5f3ff;border:0.15vh solid #e9d5ff;border-radius:1.2vw;padding:2vh 3vw;display:flex;flex-direction:column;align-items:center;gap:0.8vh;box-shadow:0 0.4vh 1.5vh rgba(124,58,237,0.08);background:rgba(255,255,255,0.7);">
-        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#1e1b2e;">On vient de voir que mettre un verbe après l’adverbe « 못 » signifie « ne pas pouvoir faire » cette action. En revanche, écrit sans espace, <span class="text-violet-600 font-bold">« 못하다 » forme un seul mot qui veut dire « ne pas bien faire quelque chose » ou « ne pas avoir de bonnes capacités »</span>. Ça veut dire qu’on fait bien l’action, mais qu’on n’a pas un bon niveau.</p>
-      </div>
+          <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#1e1b2e;">On vient de voir que mettre un verbe après l’adverbe « 못 » signifie « ne pas pouvoir faire » cette action. En revanche, écrit sans espace, <span class="text-violet-600 font-bold">« 못하다 » forme un seul mot qui veut dire « ne pas bien faire quelque chose » ou « ne pas avoir de bonnes capacités »</span>. Ça veut dire qu’on fait bien l’action, mais qu’on n’a pas un bon niveau.</p>
+        </div>
       </div>
     </div>
   </div>
@@ -276,9 +258,9 @@
       <div style="background:#f5f3ff;border:0.15vh solid #e9d5ff;border-radius:1.2vw;padding:2vh 3vw;display:flex;flex-direction:column;align-items:center;gap:0.8vh;box-shadow:0 0.4vh 1.5vh rgba(124,58,237,0.08);width:100%;gap:1vh;">
         <p class="ko" style="font-size:clamp(1.3rem,max(3.5vw,3.5vh),2.3rem);font-weight:700;text-align:center;"><span class="text-blue-600">친구</span>는 <span class="text-green-600">노래</span>를 <span class="text-purple-600">못해요</span>.</p>
         <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;"><span class="text-blue-600">ami</span> <span class="text-green-600">chanson</span> <span class="text-purple-600">ne pas bien faire</span></p>
-<p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Mon ami ne chante pas bien.</p>
-      <button class="mic-btn disabled" id="mic-10" onclick="handleMicClick(10)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
-      <div class="feedback-area invisible-fb" id="feedback-10" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
+        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Mon ami ne chante pas bien.</p>
+        <button class="mic-btn disabled" id="mic-10" onclick="handleMicClick(10)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
+        <div class="feedback-area invisible-fb" id="feedback-10" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
       </div>
     </div>
   </div>
@@ -290,9 +272,9 @@
       <div style="background:#f5f3ff;border:0.15vh solid #e9d5ff;border-radius:1.2vw;padding:2vh 3vw;display:flex;flex-direction:column;align-items:center;gap:0.8vh;box-shadow:0 0.4vh 1.5vh rgba(124,58,237,0.08);width:100%;gap:1vh;">
         <p class="ko" style="font-size:clamp(1.3rem,max(3.5vw,3.5vh),2.3rem);font-weight:700;text-align:center;"><span class="text-blue-600">친구</span>는 <span class="text-green-600">노래</span>를 <span class="text-purple-600">못해요</span>.</p>
         <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;"><span class="text-blue-600">ami</span> <span class="text-green-600">chanson</span> <span class="text-purple-600">ne pas bien faire</span></p>
-<p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Mon ami ne chante pas bien.</p>
-      <button class="mic-btn disabled" id="mic-11" onclick="handleMicClick(11)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
-      <div class="feedback-area invisible-fb" id="feedback-11" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
+        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Mon ami ne chante pas bien.</p>
+        <button class="mic-btn disabled" id="mic-11" onclick="handleMicClick(11)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
+        <div class="feedback-area invisible-fb" id="feedback-11" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
       </div>
     </div>
   </div>
@@ -304,9 +286,9 @@
       <div style="background:#f5f3ff;border:0.15vh solid #e9d5ff;border-radius:1.2vw;padding:2vh 3vw;display:flex;flex-direction:column;align-items:center;gap:0.8vh;box-shadow:0 0.4vh 1.5vh rgba(124,58,237,0.08);width:100%;gap:1vh;">
         <p class="ko" style="font-size:clamp(1.3rem,max(3.5vw,3.5vh),2.3rem);font-weight:700;text-align:center;"><span class="text-blue-600">친구</span>는 <span class="text-purple-600">노래를 부르</span><span class="text-red-500">지 않아요</span>.</p>
         <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;"><span class="text-blue-600">ami</span> <span class="text-purple-600">chanter une chanson</span> <span class="text-red-500">ne pas</span></p>
-<p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Mon ami ne chante pas.</p>
-      <button class="mic-btn disabled" id="mic-12" onclick="handleMicClick(12)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
-      <div class="feedback-area invisible-fb" id="feedback-12" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
+        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Mon ami ne chante pas.</p>
+        <button class="mic-btn disabled" id="mic-12" onclick="handleMicClick(12)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
+        <div class="feedback-area invisible-fb" id="feedback-12" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
       </div>
     </div>
   </div>
@@ -325,16 +307,13 @@
         </div>
         <div class="expl-card card-clickable" onclick="playClickAudio(13, 0)">
           <div style="display:flex;align-items:center;gap:0.5vw;"><i class="ph-fill ph-speaker-high expl-icon"></i>
-          <p class="ko expl-ko">
-<span class="text-blue-600">친구</span>는 <span class="text-purple-600">노래를 부르</span><span class="text-red-500">지 않아요</span>.</p></div>
-          <p class="expl-sub">
-<span class="text-blue-600">ami</span> <span class="text-purple-600">chanter une chanson</span> <span class="text-red-500">ne pas</span>
-</p>
+          <p class="ko expl-ko"><span class="text-blue-600">친구</span>는 <span class="text-purple-600">노래를 부르</span><span class="text-red-500">지 않아요</span>.</p></div>
+          <p class="expl-sub"><span class="text-blue-600">ami</span> <span class="text-purple-600">chanter une chanson</span> <span class="text-red-500">ne pas</span></p>
           <p class="expl-sub2">Mon ami ne chante pas.</p>
         </div>
         <div style="background:#f5f3ff;border:0.15vh solid #e9d5ff;border-radius:1.2vw;padding:2vh 3vw;display:flex;flex-direction:column;align-items:center;gap:0.8vh;box-shadow:0 0.4vh 1.5vh rgba(124,58,237,0.08);background:rgba(255,255,255,0.7);">
-        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#1e1b2e;">Exactement comme « 안 », « -지 않다 » exprime une négation simple sans raison particulière. Il prend la forme d’<span class="text-violet-600 font-bold">un suffixe qui s’attache au radical d’un verbe ou d’un adjectif</span>. Les deux ont le même sens, mais <span class="text-violet-600 font-bold">« -지 않다 » donne un ton un peu plus formel et s’utilise davantage à l’écrit</span>. Quand on emploie « -지 않다 », la conjugaison se fait tout à la fin de la phrase, sur « 않다 ».</p>
-      </div>
+          <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#1e1b2e;">Exactement comme « 안 », « -지 않다 » exprime une négation simple sans raison particulière. Il prend la forme d’<span class="text-violet-600 font-bold">un suffixe qui s’attache au radical d’un verbe ou d’un adjectif</span>. Les deux ont le même sens, mais <span class="text-violet-600 font-bold">« -지 않다 » donne un ton un peu plus formel et s’utilise davantage à l’écrit</span>. Quand on emploie « -지 않다 », la conjugaison se fait tout à la fin de la phrase, sur « 않다 ».</p>
+        </div>
       </div>
     </div>
   </div>
@@ -346,9 +325,9 @@
       <div style="background:#f5f3ff;border:0.15vh solid #e9d5ff;border-radius:1.2vw;padding:2vh 3vw;display:flex;flex-direction:column;align-items:center;gap:0.8vh;box-shadow:0 0.4vh 1.5vh rgba(124,58,237,0.08);width:100%;gap:1vh;">
         <p class="ko" style="font-size:clamp(1.3rem,max(3.5vw,3.5vh),2.3rem);font-weight:700;text-align:center;"><span class="text-blue-600">친구</span>는 <span class="text-purple-600">노래를 부르</span><span class="text-red-500">지 않아요</span>.</p>
         <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;"><span class="text-blue-600">ami</span> <span class="text-purple-600">chanter une chanson</span> <span class="text-red-500">ne pas</span></p>
-<p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Mon ami ne chante pas.</p>
-      <button class="mic-btn disabled" id="mic-14" onclick="handleMicClick(14)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
-      <div class="feedback-area invisible-fb" id="feedback-14" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
+        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Mon ami ne chante pas.</p>
+        <button class="mic-btn disabled" id="mic-14" onclick="handleMicClick(14)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
+        <div class="feedback-area invisible-fb" id="feedback-14" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
       </div>
     </div>
   </div>
@@ -363,9 +342,9 @@
           <p class="ko" style="font-size:clamp(1.3rem,max(3.5vw,3.5vh),2.3rem);font-weight:700;text-align:center;">저는 음악을 <span class="blank" data-page="15" data-answer="안">◯</span> <span class="blank" data-page="15" data-answer="들어요">◯◯◯</span>.</p>
         </div>
         <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;">je musique ne pas écouter</p>
-<p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Je n'écoute pas de musique.</p>
-      <button class="mic-btn disabled" id="mic-15" onclick="handleMicClick(15)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
-      <div class="feedback-area invisible-fb" id="feedback-15" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
+        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Je n'écoute pas de musique.</p>
+        <button class="mic-btn disabled" id="mic-15" onclick="handleMicClick(15)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
+        <div class="feedback-area invisible-fb" id="feedback-15" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
       </div>
     </div>
   </div>
@@ -380,9 +359,9 @@
           <p class="ko" style="font-size:clamp(1.3rem,max(3.5vw,3.5vh),2.3rem);font-weight:700;text-align:center;">저는 <span class="blank" data-page="16" data-answer="소리를">◯◯◯</span> <span class="blank" data-page="16" data-answer="못">◯</span> 들어요.</p>
         </div>
         <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;">je son ne pas pouvoir écouter</p>
-<p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Je ne peux pas entendre le son.</p>
-      <button class="mic-btn disabled" id="mic-16" onclick="handleMicClick(16)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
-      <div class="feedback-area invisible-fb" id="feedback-16" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
+        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Je ne peux pas entendre le son.</p>
+        <button class="mic-btn disabled" id="mic-16" onclick="handleMicClick(16)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
+        <div class="feedback-area invisible-fb" id="feedback-16" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
       </div>
     </div>
   </div>
@@ -397,9 +376,9 @@
           <p class="ko" style="font-size:clamp(1.3rem,max(3.5vw,3.5vh),2.3rem);font-weight:700;text-align:center;"><span class="blank" data-page="17" data-answer="친구">◯◯</span>는 노래를 <span class="blank" data-page="17" data-answer="못해요">◯◯◯</span>.</p>
         </div>
         <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;">ami chanson ne pas bien faire</p>
-<p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Mon ami ne chante pas bien.</p>
-      <button class="mic-btn disabled" id="mic-17" onclick="handleMicClick(17)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
-      <div class="feedback-area invisible-fb" id="feedback-17" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
+        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Mon ami ne chante pas bien.</p>
+        <button class="mic-btn disabled" id="mic-17" onclick="handleMicClick(17)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
+        <div class="feedback-area invisible-fb" id="feedback-17" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
       </div>
     </div>
   </div>
@@ -414,9 +393,9 @@
           <p class="ko" style="font-size:clamp(1.3rem,max(3.5vw,3.5vh),2.3rem);font-weight:700;text-align:center;">친구는 <span class="blank" data-page="18" data-answer="노래">◯◯</span>를 부르<span class="blank" data-page="18" data-answer="지">◯</span> <span class="blank" data-page="18" data-answer="않아요">◯◯◯</span>.</p>
         </div>
         <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;">ami chanter une chanson ne pas</p>
-<p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Mon ami ne chante pas.</p>
-      <button class="mic-btn disabled" id="mic-18" onclick="handleMicClick(18)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
-      <div class="feedback-area invisible-fb" id="feedback-18" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
+        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Mon ami ne chante pas.</p>
+        <button class="mic-btn disabled" id="mic-18" onclick="handleMicClick(18)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
+        <div class="feedback-area invisible-fb" id="feedback-18" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
       </div>
     </div>
   </div>
@@ -428,9 +407,9 @@
       <div style="background:#f5f3ff;border:0.15vh solid #e9d5ff;border-radius:1.2vw;padding:2vh 3vw;display:flex;flex-direction:column;align-items:center;gap:0.8vh;box-shadow:0 0.4vh 1.5vh rgba(124,58,237,0.08);width:100%;gap:1vh;">
         <p class="ko" style="font-size:clamp(1.3rem,max(3.5vw,3.5vh),2.3rem);font-weight:700;text-align:center;"><span class="blank" data-page="19" data-answer="저는">◯◯</span> 음악을 <span class="blank" data-page="19" data-answer="안">◯</span> <span class="blank" data-page="19" data-answer="들어요">◯◯◯</span>.</p>
         <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;">je musique ne pas écouter</p>
-<p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Je n'écoute pas de musique.</p>
-      <button class="mic-btn disabled" id="mic-19" onclick="handleMicClick(19)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
-      <div class="feedback-area invisible-fb" id="feedback-19" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
+        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Je n'écoute pas de musique.</p>
+        <button class="mic-btn disabled" id="mic-19" onclick="handleMicClick(19)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
+        <div class="feedback-area invisible-fb" id="feedback-19" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
       </div>
     </div>
   </div>
@@ -442,9 +421,9 @@
       <div style="background:#f5f3ff;border:0.15vh solid #e9d5ff;border-radius:1.2vw;padding:2vh 3vw;display:flex;flex-direction:column;align-items:center;gap:0.8vh;box-shadow:0 0.4vh 1.5vh rgba(124,58,237,0.08);width:100%;gap:1vh;">
         <p class="ko" style="font-size:clamp(1.3rem,max(3.5vw,3.5vh),2.3rem);font-weight:700;text-align:center;">저는 <span class="blank" data-page="20" data-answer="소리를">◯◯◯</span> <span class="blank" data-page="20" data-answer="못">◯</span> <span class="blank" data-page="20" data-answer="들어요">◯◯◯</span>.</p>
         <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;">je son ne pas pouvoir écouter</p>
-<p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Je ne peux pas entendre le son.</p>
-      <button class="mic-btn disabled" id="mic-20" onclick="handleMicClick(20)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
-      <div class="feedback-area invisible-fb" id="feedback-20" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
+        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Je ne peux pas entendre le son.</p>
+        <button class="mic-btn disabled" id="mic-20" onclick="handleMicClick(20)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
+        <div class="feedback-area invisible-fb" id="feedback-20" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
       </div>
     </div>
   </div>
@@ -456,9 +435,9 @@
       <div style="background:#f5f3ff;border:0.15vh solid #e9d5ff;border-radius:1.2vw;padding:2vh 3vw;display:flex;flex-direction:column;align-items:center;gap:0.8vh;box-shadow:0 0.4vh 1.5vh rgba(124,58,237,0.08);width:100%;gap:1vh;">
         <p class="ko" style="font-size:clamp(1.3rem,max(3.5vw,3.5vh),2.3rem);font-weight:700;text-align:center;"><span class="blank" data-page="21" data-answer="친구는">◯◯◯</span> 노래를 <span class="blank" data-page="21" data-answer="못해요">◯◯◯</span>.</p>
         <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;">ami chanson ne pas bien faire</p>
-<p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Mon ami ne chante pas bien.</p>
-      <button class="mic-btn disabled" id="mic-21" onclick="handleMicClick(21)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
-      <div class="feedback-area invisible-fb" id="feedback-21" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
+        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Mon ami ne chante pas bien.</p>
+        <button class="mic-btn disabled" id="mic-21" onclick="handleMicClick(21)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
+        <div class="feedback-area invisible-fb" id="feedback-21" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
       </div>
     </div>
   </div>
@@ -470,9 +449,9 @@
       <div style="background:#f5f3ff;border:0.15vh solid #e9d5ff;border-radius:1.2vw;padding:2vh 3vw;display:flex;flex-direction:column;align-items:center;gap:0.8vh;box-shadow:0 0.4vh 1.5vh rgba(124,58,237,0.08);width:100%;gap:1vh;">
         <p class="ko" style="font-size:clamp(1.3rem,max(3.5vw,3.5vh),2.3rem);font-weight:700;text-align:center;"><span class="blank" data-page="22" data-answer="친구는">◯◯◯</span> <span class="blank" data-page="22" data-answer="노래를">◯◯◯</span> <span class="blank" data-page="22" data-answer="부르지">◯◯◯</span> <span class="blank" data-page="22" data-answer="않아요">◯◯◯</span>.</p>
         <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;">ami chanter une chanson ne pas</p>
-<p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Mon ami ne chante pas.</p>
-      <button class="mic-btn disabled" id="mic-22" onclick="handleMicClick(22)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
-      <div class="feedback-area invisible-fb" id="feedback-22" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
+        <p style="font-size:min(clamp(0.99rem,max(2.42vw,2.42vh),1.43rem),3vh);font-weight:500;text-align:center;color:#6b7280;font-style:italic;">Mon ami ne chante pas.</p>
+        <button class="mic-btn disabled" id="mic-22" onclick="handleMicClick(22)"><i class="ph-fill ph-microphone" style="font-size:var(--btn);"></i></button>
+        <div class="feedback-area invisible-fb" id="feedback-22" style="font-size:clamp(0.8rem,max(1.5vw,1.5vh),1rem);font-weight:600;text-align:center;"></div>
       </div>
     </div>
   </div>
@@ -565,7 +544,7 @@ const CLICK_AUDIO = {
 };
 
 // 설명 오디오 뒤에 카드 오디오를 이어 재생하는 페이지
-const AUTO_CLICK_PAGES = [4, 6, 13];
+const AUTO_CLICK_PAGES = [];
 
 const SENTENCE_AUDIO = {
   19: audioMap['C4S1'], 20: audioMap['C4S2'], 21: audioMap['C4S3'], 22: audioMap['C4S4'],
@@ -654,9 +633,6 @@ function playSfx(type) {
 /* ═══════════════════════════════════════
    AUDIO MANAGEMENT
    ═══════════════════════════════════════ */
-// 재생은 항상 같은 audio 엘리먼트를 재사용한다 (2.html과 동일 방식).
-// 매번 new Audio()를 만들면 녹음·전사 뒤 타이머 재생(Repeat hide 재시도 등)이 모바일 자동재생 정책에 막힌다.
-// 사용자 제스처(Commencer·마이크·하단바·카드 클릭)에서 엘리먼트를 미리 활성화해 이후 타이머 재생을 허용받는다.
 let audioEl = null;
 const SILENT_WAV = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAESsAABErAAABAAgAZGF0YQAAAAA=';
 function getAudioEl() {
@@ -692,14 +668,13 @@ function playAudio(url, onEnded) {
     el.onerror = null;
     if (currentAudio === el) currentAudio = null;
     if (onEnded) onEnded();
-    // 이어질 오디오가 예약돼 있으면 동기화 보류 (깜빡임 방지)
     if (!audioTimer && !cardAudioTimer) syncMicAudioState();
   };
   el.onended = done;
   el.onerror = done;
   el.src = url;
   try { el.currentTime = 0; } catch (e) {}
-  syncMicAudioState(); // 오디오 재생 중 → 마이크 비활성
+  syncMicAudioState();
   const tryPlay = (attempt) => {
     if (el._token !== token || token._done) return;
     let p;
@@ -713,7 +688,6 @@ function playAudio(url, onEnded) {
   tryPlay(0);
 }
 
-/* 오디오가 재생 중이지 않을 땐 마이크가 항상 활성 (2026-09-12 규칙) */
 function syncMicAudioState() {
   const n = currentPage;
   if (!EXERCISES[n]) return;
@@ -744,7 +718,7 @@ function stopAudio() {
 
 function playCardAudio(pageNum) {
   unlockAudioEl();
-  if (isRecording) return; // 말하기 사용 중 듣기 버튼 차단
+  if (isRecording) return;
   if (CARD_AUDIO[pageNum]) playAudio(CARD_AUDIO[pageNum]);
 }
 
@@ -755,7 +729,7 @@ function setListenDisabled(pageNum, disabled) {
 
 function playClickAudio(pageNum, idx = 0) {
   unlockAudioEl();
-  if (isRecording) return; // 말하기 사용 중 오디오 재생 차단
+  if (isRecording) return;
   const entry = CLICK_AUDIO[pageNum];
   if (!entry) return;
   const url = Array.isArray(entry) ? entry[idx] : entry;
@@ -832,28 +806,7 @@ function updateBottomBar() {
 /* ═══════════════════════════════════════
    PAGE ENTER HANDLER
    ═══════════════════════════════════════ */
-// 승인된 화면 초과 시 비율 축소 (설명 페이지)
 const FIT_PAGES = [4, 6, 9, 13];
-
-function fitPage10Font() {
-  const page = document.getElementById('page-10');
-  if (!page) return;
-  const wrap = page.querySelector(':scope > div');
-  if (!wrap) return;
-  const cs = getComputedStyle(page);
-  const avail = page.clientHeight - parseFloat(cs.paddingTop || 0) - parseFloat(cs.paddingBottom || 0);
-  if (avail <= 0) return;
-  page.style.setProperty('--fit10', 1);
-  let h = wrap.offsetHeight;
-  if (h <= avail + 1) return;
-  let f = Math.max(0.34, avail / h);
-  for (let i = 0; i < 14; i++) {
-    page.style.setProperty('--fit10', f.toFixed(3));
-    h = wrap.offsetHeight;
-    if (h <= avail + 1) break;
-    f = Math.max(0.34, f * (avail / h) * 0.995);
-  }
-}
 
 function fitPageContent(n) {
   const page = document.getElementById('page-' + n);
@@ -869,10 +822,8 @@ function fitPageContent(n) {
   wrap.style.transform = '';
   const cs = getComputedStyle(page);
   const padT = parseFloat(cs.paddingTop || 0), padB = parseFloat(cs.paddingBottom || 0);
-  // 하단바 공간은 .page 의 padding-bottom 에 이미 포함되어 있으므로 따로 빼지 않는다
   const avail = page.clientHeight - padT - padB;
   if (avail <= 0) return;
-  // transform 은 레이아웃 높이에 영향을 주지 않으므로 layout 높이(offsetHeight)로 배율을 계산한다
   const naturalH = wrap.offsetHeight;
   if (!naturalH) return;
   if (naturalH <= avail + 1) return;
@@ -882,13 +833,7 @@ function fitPageContent(n) {
 }
 
 function handlePageEnter(n) {
-  if (n === 10) {
-    setTimeout(() => fitPage10Font(), 60);
-    setTimeout(() => fitPage10Font(), 320);
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fitPage10Font());
-  }
   if (FIT_PAGES.indexOf(n) !== -1) {
-    // 웹폰트 로딩으로 높이가 바뀌므로 여러 시점에 다시 맞춘다
     setTimeout(() => fitPageContent(n), 60);
     setTimeout(() => fitPageContent(n), 320);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fitPageContent(n));
@@ -912,7 +857,6 @@ function handlePageEnter(n) {
     if (pageState[n]?.completed) {
       restoreState(n);
     } else if (EXERCISES[n]) {
-      // 미완료 문제 페이지 재방문: 오디오 체인 재실행 후 마이크 활성화
       startExerciseChain(n);
     }
     return;
@@ -927,21 +871,17 @@ function startExerciseChain(n) {
   if (PAGE_AUDIO[n]) {
     audioTimer = setTimeout(() => {
       playAudio(PAGE_AUDIO[n], () => {
-        // After page audio, check for card audio
         if (CARD_AUDIO[n]) {
           cardAudioTimer = setTimeout(() => {
-            playAudio(CARD_AUDIO[n]); // 종료 시 syncMicAudioState가 마이크 활성화
+            playAudio(CARD_AUDIO[n]);
           }, 500);
         } else if (AUTO_CLICK_PAGES.includes(n) && CLICK_AUDIO[n]) {
-          // 설명 페이지 4·8·11·13: 페이지 오디오 직후 카드(text&audio) 본문 문장 오디오 1회 자동 재생
-          // 카드가 여러 개면 마지막 카드(문장 카드) 오디오를 재생한다
           const entry = CLICK_AUDIO[n];
           const url = Array.isArray(entry) ? entry[entry.length - 1] : entry;
           cardAudioTimer = setTimeout(() => {
             playAudio(url);
           }, 500);
         }
-        // 카드 오디오가 없으면 인트로 종료 시 syncMicAudioState가 활성화
       });
     }, 300);
   } else if (EXERCISES[n]) {
@@ -980,7 +920,6 @@ async function startRecording(pageNum) {
   const micBtn = document.getElementById('mic-' + pageNum);
   const feedbackEl = document.getElementById('feedback-' + pageNum);
 
-  // 말하기 사용 중 오디오 재생 차단: 녹음 시작 시 재생 중인 오디오 정지
   stopAudio();
   setListenDisabled(pageNum, true);
 
@@ -1019,7 +958,6 @@ async function startRecording(pageNum) {
     micBtn.classList.add('recording');
     micBtn.innerHTML = '<i class="ph-fill ph-stop" style="font-size:var(--btn);"></i>';
 
-    // Max 6 seconds (Golden Rule)
     const _words = ((EXERCISES[pageNum] && EXERCISES[pageNum].expected) || '').trim().split(/\s+/).length;
     const _limit = _words >= 6 ? 10000 : 6000;
     recordingTimeout = setTimeout(() => {
@@ -1045,7 +983,7 @@ function stopRecording() {
   }
 }
 
-/* ── Jamo-based Levenshtein similarity scoring (2026-09-07) ── */
+/* ── Jamo-based Levenshtein similarity scoring ── */
 const CHOSUNG = ['ㄱ','ㄲ','ㄴ','ㄷ','ㄸ','ㄹ','ㅁ','ㅂ','ㅃ','ㅅ','ㅆ','ㅇ','ㅈ','ㅉ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ'];
 const JUNGSUNG = ['ㅏ','ㅐ','ㅑ','ㅒ','ㅓ','ㅔ','ㅕ','ㅖ','ㅗ','ㅘ','ㅙ','ㅚ','ㅛ','ㅜ','ㅝ','ㅞ','ㅟ','ㅠ','ㅡ','ㅢ','ㅣ'];
 const JONGSUNG = ['','ㄱ','ㄲ','ㄳ','ㄴ','ㄵ','ㄶ','ㄷ','ㄸ','ㄹ','ㄺ','ㄻ','ㄼ','ㄽ','ㄾ','ㄿ','ㅀ','ㅁ','ㅂ','ㅄ','ㅅ','ㅆ','ㅇ','ㅈ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ'];
@@ -1108,7 +1046,8 @@ async function processGeminiChat(audioBase64, mimeType, pageNum) {
       parts: [
         { inline_data: { mime_type: mimeType, data: audioBase64 } }
       ]
-    }] };
+    }]
+  };
 
   let transcript = "";
   let isPass = false;
@@ -1128,12 +1067,9 @@ async function processGeminiChat(audioBase64, mimeType, pageNum) {
     const data = await res.json();
     const resultText = (data.text || "").trim();
 
-    // Gemini returns ONLY the verbatim transcription (2026-09-07 rule)
     transcript = resultText;
     geminiErrorStreak = 0;
 
-    // Score = jamo(consonant/vowel)-decomposed Levenshtein similarity vs the expected answer
-    // 복수 정답 처리: 제시된 모든 정답을 인정하고, 발화값과 가장 유사한 답을 선택 (Golden Rule)
     const candidates = Array.isArray(ex.expected) ? ex.expected : [ex.expected];
     candidates.forEach((cand, i) => {
       const sc = jamoSimilarity(cand, transcript);
@@ -1159,8 +1095,6 @@ function evaluateResult(pageNum, isPass, transcript, score, bestIdx = 0) {
   const ex = EXERCISES[pageNum];
   const state = pageState[pageNum];
   const micBtn = document.getElementById('mic-' + pageNum);
-  const feedbackEl = document.getElementById('feedback-' + pageNum);
-  const transcriptEl = document.getElementById('transcript-' + pageNum);
 
   if (isPass) {
     playSfx('correct');
@@ -1170,7 +1104,6 @@ function evaluateResult(pageNum, isPass, transcript, score, bestIdx = 0) {
     if (ex.type === 'repeat') {
       showFeedback(pageNum, MSG.SUCCESS_END, 'success', transcript, score);
     } else {
-      // hide or trad: reveal blanks
       showFeedback(pageNum, MSG.SUCCESS_END, 'success', transcript, score);
       revealBlanks(pageNum, bestIdx === 1);
       if (ex.type === 'trad') {
@@ -1185,18 +1118,14 @@ function evaluateResult(pageNum, isPass, transcript, score, bestIdx = 0) {
     playSfx('wrong');
 
     if (ex.type === 'repeat') {
-      // 1 attempt: fail → end
       state.completed = true;
       showFeedback(pageNum, MSG.FAIL_END, 'fail', transcript, score);
       disableMic(pageNum);
     } else {
-      // hide or trad: check attempts
       if (state.attempts < ex.maxAttempts) {
-        // Can retry (2026-09-12 rule): Repeat (hide) = NO reveal, audio replay only / Trad = reveal the answer, no audio
         if (ex.type === 'trad') revealBlanks(pageNum);
         showFeedback(pageNum, MSG.FAIL_RETRY, 'fail', transcript, score);
         if (ex.type === 'hide' && CARD_AUDIO[pageNum]) {
-          // Replay the sentence audio only (2026-09-12: no answer reveal) — mic re-enables via syncMicAudioState
           audioTimer = setTimeout(() => {
             playAudio(CARD_AUDIO[pageNum]);
           }, 1500);
@@ -1207,7 +1136,6 @@ function evaluateResult(pageNum, isPass, transcript, score, bestIdx = 0) {
           }, 1500);
         }
       } else {
-        // Max attempts reached
         state.completed = true;
         showFeedback(pageNum, MSG.ANSWER_REVEAL, 'fail', transcript, score);
         revealBlanks(pageNum);
@@ -1274,8 +1202,6 @@ function restoreState(pageNum) {
 
 /* ═══════════════════════════════════════
    BLANK CLICK REVEAL (Trad pages)
-   동그라미(◯)를 클릭하면 해당 글자만 공개. 시도 횟수와 무관, 페널티 없음.
-   기존 공개(정답 시 / 과제 종료 시)는 revealBlanks가 그대로 처리.
    ═══════════════════════════════════════ */
 function initBlankClicks() {
   Object.keys(EXERCISES).forEach(k => {
@@ -1310,7 +1236,6 @@ document.addEventListener('visibilitychange', () => {
   }
 });
 
-// 탭 복귀 시 중단된 오디오 체인 재개: 마이크가 죽어 있으면 다시 활성화 경로로 수렴
 function resumeCurrentPage() {
   const n = currentPage;
   if (!EXERCISES[n]) return;
@@ -1320,14 +1245,12 @@ function resumeCurrentPage() {
   const micBtn = document.getElementById('mic-' + n);
   if (!micBtn || !micBtn.classList.contains('disabled')) return;
   if (pageState[n]?.attempts > 0 && CARD_AUDIO[n]) {
-    // 재시도 중이었던 경우: 카드 오디오만 재생 — 종료 시 syncMicAudioState가 활성화
     playAudio(CARD_AUDIO[n]);
   } else {
     startExerciseChain(n);
   }
 }
 window.addEventListener('resize', () => {
-  if (currentPage === 10) fitPage10Font();
   if (FIT_PAGES.indexOf(currentPage) !== -1) fitPageContent(currentPage);
 });
 window.addEventListener('pagehide', () => { stopAudio(); });
@@ -1337,10 +1260,11 @@ function triggerLessonComplete() {
   window.parent.postMessage({ type: 'lesson_complete' }, '*');
 }
 
-// Add spin keyframe for spinner
 const style = document.createElement('style');
 style.textContent = '@keyframes spin { from{transform:rotate(0)} to{transform:rotate(360deg)} } .ph-spinner{animation:spin 1s linear infinite}';
 document.head.appendChild(style);
 
 initBlankClicks();
 </script>
+</body>
+</html>
